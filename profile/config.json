@@ -1,0 +1,82 @@
+{
+  "username": "sidhutz",
+  "name": "SIDHUTZ",
+  "role": "BCA student building AI tools and web apps",
+  "location": "Uttar Pradesh, India",
+  "about": [
+    [
+      "Build a student hub with calculators and cloud sync",
+      "Sep 2026"
+    ],
+    [
+      "Plan personalized trips through Varanasi",
+      "Sep 2026"
+    ],
+    [
+      "Add voice commands to a Windows assistant",
+      "Apr 2026"
+    ],
+    [
+      "Publish my first portfolio with HTML, CSS and JS",
+      "Aug 2025"
+    ]
+  ],
+  "stack": [
+    "Python",
+    "C++",
+    "JavaScript",
+    "TypeScript",
+    "Next.js",
+    "Firebase",
+    "HTML5",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "student_hub",
+      "description": "Calculate grades and more with 15 student tools and cloud sync.",
+      "language": "TypeScript",
+      "tags": [
+        "Next.js",
+        "Firebase"
+      ],
+      "url": "https://github.com/sidhutz/student_hub"
+    },
+    {
+      "name": "tripPlanner",
+      "description": "Build a Varanasi itinerary with local sights and cost estimates.",
+      "language": "TypeScript",
+      "tags": [
+        "AI",
+        "Travel"
+      ],
+      "url": "https://github.com/sidhutz/tripPlanner"
+    },
+    {
+      "name": "sidhuAI",
+      "description": "Open apps and check the weather by voice on Windows.",
+      "language": "Python",
+      "tags": [
+        "Voice",
+        "Windows"
+      ],
+      "url": "https://github.com/sidhutz/sidhuAI"
+    },
+    {
+      "name": "nots",
+      "description": "Sign in with Google to upload and manage private study notes.",
+      "language": "JavaScript",
+      "tags": [
+        "Notes",
+        "Google login"
+      ],
+      "url": "https://github.com/sidhutz/nots"
+    }
+  ],
+  "links": {
+    "Instagram": "https://instagram.com/sidhutz",
+    "GitHub": "https://github.com/sidhutz",
+    "LinkedIn": "https://linkedin.com/in/sidhutz",
+    "Email": "mailto:sidhutz@gmail.com"
+  }
+}
