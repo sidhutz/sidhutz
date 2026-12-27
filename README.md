@@ -8,7 +8,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img width="49%" alt="Commits 316, PRs 0, Issues 0, Stars 25, Repos 25" src="profile/cards/stats-light.svg"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img width="49%" alt="Share of code by language: Python, TypeScript, JavaScript, CSS, HTML, Other" src="profile/cards/languages-light.svg"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="331 contributions, current streak 1, longest 13 days" src="profile/cards/streak-light.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img width="100%" alt="323 contributions, current streak 0, longest 13 days" src="profile/cards/streak-light.svg"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img width="100%" alt="Selected projects" src="profile/cards/projects-light.svg"></picture>
 
